@@ -1,9 +1,9 @@
-## # Tech Stack
-🐍 Python (pandas, scikit-learn, FastAPI)
-🐳 Docker
-🔁 Makefile or Bash for automation
-📁 Local data/ directory
-🧪 MLflow (optional) for model tracking
+```## # Tech Stack```
+```🐍 Python (pandas, scikit-learn, FastAPI)```
+```🐳 Docker```
+```🔁 Makefile or Bash for automation```
+```📁 Local data/ directory```
+```🧪 MLflow (optional) for model tracking```
 
 ## 📁 Project Structure
 /ml-devops-poc$ tree
