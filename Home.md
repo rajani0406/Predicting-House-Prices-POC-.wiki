@@ -1,23 +1,17 @@
 ```## # Tech Stack```
-```🐍 Python (pandas, scikit-learn, FastAPI)```
-```🐳 Docker```
-```🔁 Makefile or Bash for automation```
-```📁 Local data/ directory```
-```🧪 MLflow (optional) for model tracking```
+
+* 🐍 Python (pandas, scikit-learn, FastAPI)
+* 🐳 Docker
+* 🔁 Makefile or Bash for automation
+* 📁 Local data/ directory
+* 🧪 MLflow (optional) for model tracking
+
+***
 
 ## 📁 Project Structure
-/ml-devops-poc$ tree
-.
-├── app
-│   ├── Dockerfile
-│   ├── main.py
-│   └── requirements.txt
-├── data
-│   └── housing.csv
-├── EDA_and_train.ipynb
-└── model
-    └── model.pkl
-3 directories, 6 files
+
+<img width="664" height="482" alt="image" src="https://github.com/user-attachments/assets/0c6c2d83-63e5-4067-b589-2a201b884921" />
+
 
 ## ✅ Prerequisites
 1. Get the Dataset
