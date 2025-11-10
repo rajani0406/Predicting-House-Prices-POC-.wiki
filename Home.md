@@ -1,11 +1,11 @@
-Tech Stack
+## # Tech Stack
 🐍 Python (pandas, scikit-learn, FastAPI)
 🐳 Docker
 🔁 Makefile or Bash for automation
 📁 Local data/ directory
 🧪 MLflow (optional) for model tracking
 
-📁 Project Structure
+## 📁 Project Structure
 /ml-devops-poc$ tree
 .
 ├── app
@@ -18,11 +18,12 @@ Tech Stack
 └── model
     └── model.pkl
 3 directories, 6 files
-✅ Prerequisites
+
+## ✅ Prerequisites
 1. Get the Dataset
 📦 Download: [California Housing Dataset](https://www.kaggle.com/datasets/camnugent/california-housing-prices?utm_source=chatgpt.com) 📂 Save to: ml-devops-poc/data/housing.csv
 
-2. Install Required Packages
+## 2. Install Required Packages
 pip install pandas scikit-learn joblib
 pip install notebook
 pip install -r requirements.txt
@@ -32,14 +33,15 @@ which jupyter-notebook
 jupyter --version
 
 
-4. Launch Jupyter Notebook
+## 4. Launch Jupyter Notebook
 jupyter notebook           # Browser View
 jupyter notebook EDA_and_train.ipynb   # Create model.pkl 
 ⚙️ Steps Overview
 📁 Project Files
 /ml-devops-poc$ ls
 app  data  EDA_and_train.ipynb  model
-🚀 Build a FastAPI Endpoint
+
+## 🚀 Build a FastAPI Endpoint
 app/main.py
 from fastapi import FastAPI
 from pydantic import BaseModel
@@ -55,14 +57,15 @@ class InputData(BaseModel):
 def predict(data: InputData):
     prediction = model.predict([[data.median_income]])
     return {"predicted_price": prediction[0]}
-CopyEdit
+
 app/requirements.txt
 fastapi
 scikit-learn
 pydantic
 joblib
 uvicorn
-📦 Containerize with Docker
+
+📦##  Containerize with Docker
 app/Dockerfile
 FROM python:3.9-slim
 
@@ -105,8 +108,10 @@ joblib.dump(model, '../model/model.pkl')
 docker run -p 8000:8000 housing-api 
 ✅ FastAPI is running at: http://0.0.0.0:8000/
 🧩 A 404 for / or /favicon.ico is normal — no root route defined.
-🔍 Test the API
+
+## 🔍 Test the API
 Using curl
 curl -X POST http://localhost:8000/predict \ -H "Content-Type: application/json" \ -d '{"median_income": 5.0}'
-✅ Expected Output
+
+## ✅ Expected Output
 {"predicted_price": 253795.0180356056}
